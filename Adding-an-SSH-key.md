@@ -6,7 +6,7 @@ After using an SSH client to access `ldap.hashbang.sh`, run the following comman
 
 ```sh
 $ read ldap_password
-# Input the password from `pass -c Hashbang/ldap_admin`; this will be copied to your clipboard.
+< Input the password from `pass -c Hashbang/ldap_admin`; this will be copied to your clipboard.
 $ docker exec -i slapd ldapmodify -D "cn=admin,dc=hashbang,dc=sh" -w $ldap_password
 < dn: uid=<username>,ou=People,dc=hashbang,dc=sh
 < changetype: modify
